@@ -1,0 +1,20 @@
+starting downloaddownload in progress with ndt-mlab3-lax04.mlab-oti.measurement-lab.org
+Avg. speed  :   887.6 Mbit/sAvg. speed  :   914.2 Mbit/sAvg. speed  :   922.8 Mbit/sAvg. speed  :   927.2 Mbit/sAvg. speed  :   929.8 Mbit/sAvg. speed  :   931.5 Mbit/sAvg. speed  :   932.8 Mbit/sAvg. speed  :   933.7 Mbit/sAvg. speed  :   934.5 Mbit/sAvg. speed  :   935.0 Mbit/sAvg. speed  :   935.5 Mbit/sAvg. speed  :   935.9 Mbit/sAvg. speed  :   936.2 Mbit/sAvg. speed  :   936.5 Mbit/sAvg. speed  :   936.7 Mbit/sAvg. speed  :   936.9 Mbit/sAvg. speed  :   937.1 Mbit/sAvg. speed  :   937.2 Mbit/sAvg. speed  :   937.3 Mbit/sAvg. speed  :   937.5 Mbit/sAvg. speed  :   937.6 Mbit/sAvg. speed  :   937.7 Mbit/sAvg. speed  :   937.8 Mbit/sAvg. speed  :   937.9 Mbit/sAvg. speed  :   938.0 Mbit/sAvg. speed  :   938.1 Mbit/sAvg. speed  :   938.2 Mbit/sAvg. speed  :   938.3 Mbit/sAvg. speed  :   938.3 Mbit/sAvg. speed  :   938.4 Mbit/sAvg. speed  :   938.4 Mbit/sAvg. speed  :   938.5 Mbit/sAvg. speed  :   938.5 Mbit/sAvg. speed  :   938.6 Mbit/sAvg. speed  :   938.6 Mbit/sAvg. speed  :   938.7 Mbit/sAvg. speed  :   938.7 Mbit/sAvg. speed  :   938.8 Mbit/sAvg. speed  :   933.7 Mbit/s
+download: complete
+starting uploadupload in progress with ndt-mlab3-lax04.mlab-oti.measurement-lab.org
+Avg. speed  :   331.8 Mbit/sAvg. speed  :   281.4 Mbit/sAvg. speed  :   769.6 Mbit/sAvg. speed  :   854.9 Mbit/sAvg. speed  :   862.7 Mbit/sAvg. speed  :   874.3 Mbit/sAvg. speed  :   880.9 Mbit/sAvg. speed  :   887.3 Mbit/sAvg. speed  :   891.3 Mbit/sAvg. speed  :   891.8 Mbit/sAvg. speed  :   899.9 Mbit/sAvg. speed  :   904.9 Mbit/sAvg. speed  :   906.1 Mbit/sAvg. speed  :   907.8 Mbit/sAvg. speed  :   908.6 Mbit/sAvg. speed  :   909.8 Mbit/sAvg. speed  :   909.9 Mbit/sAvg. speed  :   911.1 Mbit/sAvg. speed  :   914.3 Mbit/sAvg. speed  :   915.3 Mbit/sAvg. speed  :   916.5 Mbit/sAvg. speed  :   917.3 Mbit/sAvg. speed  :   918.2 Mbit/sAvg. speed  :   918.6 Mbit/sAvg. speed  :   919.1 Mbit/sAvg. speed  :   919.9 Mbit/sAvg. speed  :   922.0 Mbit/sAvg. speed  :   923.4 Mbit/sAvg. speed  :   924.1 Mbit/sAvg. speed  :   924.7 Mbit/sAvg. speed  :   925.5 Mbit/sAvg. speed  :   925.7 Mbit/sAvg. speed  :   925.8 Mbit/sAvg. speed  :   927.3 Mbit/sAvg. speed  :   927.8 Mbit/sAvg. speed  :   928.9 Mbit/sAvg. speed  :   928.8 Mbit/sAvg. speed  :   929.9 Mbit/sAvg. speed  :   930.2 Mbit/sAvg. speed  :   930.7 Mbit/sAvg. speed  :   930.6 Mbit/sAvg. speed  :   931.1 Mbit/sAvg. speed  :   931.3 Mbit/sAvg. speed  :   931.6 Mbit/sAvg. speed  :   931.7 Mbit/sAvg. speed  :   931.7 Mbit/s
+upload: complete
+
+Test results
+
+    Server: ndt-mlab3-lax04.mlab-oti.measurement-lab.org
+    Client: 128.111.5.231
+
+              Download
+     Throughput:   933.7 Mbit/s
+        Latency:     2.4 ms
+ Retransmission:     0.0 %
+
+              Upload
+     Throughput:   931.7 Mbit/s
+        Latency:     2.6 ms

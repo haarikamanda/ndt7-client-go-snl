@@ -1,0 +1,20 @@
+starting downloaddownload in progress with 128.111.5.231
+Avg. speed  : 16941.3 Mbit/sAvg. speed  : 14152.8 Mbit/sAvg. speed  : 12706.3 Mbit/sAvg. speed  : 12531.1 Mbit/sAvg. speed  : 12170.3 Mbit/sAvg. speed  : 12077.1 Mbit/sAvg. speed  : 11937.5 Mbit/sAvg. speed  : 11861.9 Mbit/sAvg. speed  : 11777.2 Mbit/sAvg. speed  : 11688.4 Mbit/sAvg. speed  : 11628.7 Mbit/sAvg. speed  : 11497.7 Mbit/sAvg. speed  : 11677.7 Mbit/sAvg. speed  : 11572.1 Mbit/sAvg. speed  : 11672.2 Mbit/sAvg. speed  : 11729.8 Mbit/sAvg. speed  : 11600.1 Mbit/sAvg. speed  : 11592.2 Mbit/sAvg. speed  : 11508.4 Mbit/sAvg. speed  : 11430.7 Mbit/sAvg. speed  : 11414.0 Mbit/sAvg. speed  : 11477.1 Mbit/sAvg. speed  : 11469.2 Mbit/sAvg. speed  : 11426.4 Mbit/sAvg. speed  : 11407.3 Mbit/sAvg. speed  : 11382.9 Mbit/sAvg. speed  : 11314.2 Mbit/sAvg. speed  : 11300.6 Mbit/sAvg. speed  : 11320.5 Mbit/sAvg. speed  : 11270.4 Mbit/sAvg. speed  : 11238.5 Mbit/sAvg. speed  : 11249.4 Mbit/sAvg. speed  : 11236.9 Mbit/sAvg. speed  : 11278.8 Mbit/sAvg. speed  : 11244.1 Mbit/sAvg. speed  : 11254.5 Mbit/sAvg. speed  : 11219.4 Mbit/sAvg. speed  : 11281.3 Mbit/sAvg. speed  : 11304.8 Mbit/s
+download: complete
+starting uploadupload in progress with 128.111.5.231
+Avg. speed  :  6308.6 Mbit/sAvg. speed  :  7380.8 Mbit/sAvg. speed  :  9684.4 Mbit/sAvg. speed  : 10108.0 Mbit/sAvg. speed  : 10067.6 Mbit/sAvg. speed  : 10180.9 Mbit/sAvg. speed  : 10263.2 Mbit/sAvg. speed  : 10268.5 Mbit/sAvg. speed  : 10275.4 Mbit/sAvg. speed  : 10278.4 Mbit/sAvg. speed  : 10344.8 Mbit/sAvg. speed  : 10410.2 Mbit/sAvg. speed  : 10461.0 Mbit/sAvg. speed  : 10460.2 Mbit/sAvg. speed  : 10465.1 Mbit/sAvg. speed  : 10628.3 Mbit/sAvg. speed  : 10627.0 Mbit/sAvg. speed  : 10625.2 Mbit/sAvg. speed  : 10643.4 Mbit/sAvg. speed  : 10663.9 Mbit/sAvg. speed  : 10667.2 Mbit/sAvg. speed  : 10666.1 Mbit/sAvg. speed  : 10694.6 Mbit/sAvg. speed  : 10694.5 Mbit/sAvg. speed  : 10666.5 Mbit/sAvg. speed  : 10667.5 Mbit/sAvg. speed  : 10662.3 Mbit/sAvg. speed  : 10658.1 Mbit/sAvg. speed  : 10669.3 Mbit/sAvg. speed  : 10671.8 Mbit/sAvg. speed  : 10669.3 Mbit/sAvg. speed  : 10664.0 Mbit/sAvg. speed  : 10681.5 Mbit/sAvg. speed  : 10723.0 Mbit/sAvg. speed  : 10738.1 Mbit/sAvg. speed  : 10762.2 Mbit/sAvg. speed  : 10779.1 Mbit/sAvg. speed  : 10787.7 Mbit/sAvg. speed  : 10794.5 Mbit/s
+upload: complete
+
+Test results
+
+    Server: 128.111.5.231
+    Client: 172.21.0.1
+
+              Download
+     Throughput: 11304.8 Mbit/s
+        Latency:     0.0 ms
+ Retransmission:     0.0 %
+
+              Upload
+     Throughput: 10794.5 Mbit/s
+        Latency:     0.0 ms
