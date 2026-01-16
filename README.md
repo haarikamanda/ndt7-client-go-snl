@@ -69,18 +69,8 @@ non-interactive periodic test runner `ndt7-prometheus-exporter`.
 
 #### Build and Run using Docker
 
-```bash
-git clone https://github.com/m-lab/ndt7-client-go
-docker build -t ndt7-prometheus-exporter .
-```
 
-To run tests repeatedly
-
-```bash
-PORT=9191
-docker run -d -p ${PORT}:8080 ndt7-prometheus-exporter
-```
-
+See the Readme in the docker folder for building a docker version of the ndt-client
 #### Sample Prometheus config
 
 ```
